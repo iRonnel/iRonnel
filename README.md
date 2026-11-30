@@ -41,18 +41,31 @@ Cloud Security, and Infrastructure Automation.
 I enjoy understanding how systems work, solving technical
 problems, and continuously learning new technologies.
 
+
 ## Technical Skills
 
-### Cloud Infrastructure
+### AWS Cloud Services
 
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Amazon S3](https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge)
 ![CloudFront](https://img.shields.io/badge/CloudFront-8C4FFF?style=for-the-badge)
+![Amazon EC2](https://img.shields.io/badge/Amazon_EC2-FF9900?style=for-the-badge)
+![Amazon VPC](https://img.shields.io/badge/Amazon_VPC-8C4FFF?style=for-the-badge)
+![AWS Budgets](https://img.shields.io/badge/AWS_Budgets-FF9900?style=for-the-badge)
 
 ### Operating Systems & Scripting
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+
+### Networking & Security
+
+- TCP/IP and OSI Model
+- IP Addressing and Subnetting
+- VPC, Subnets and Route Tables
+- Internet Gateways and Security Groups
+- SSH and HTTPS
+- S3 Bucket Policies and Origin Access Control
 
 ### Development & Version Control
 
@@ -67,10 +80,33 @@ problems, and continuously learning new technologies.
 
 - Building Management Systems (BMS)
 - Building Automation and Control Systems
-- BACnet and Modbus
+- BACnet and Modbus Communication Protocols
 - HVAC and Electrical Equipment Integration
-- System Troubleshooting
+- Technical Troubleshooting
 - Testing and Commissioning
+
+These skills are developed through professional engineering
+experience, AWS re/Start hands-on laboratories, independent
+practice, and personal cloud projects.
+
+
+## AWS re/Start Hands-on Experience
+
+Currently developing practical cloud computing skills through
+the AWS re/Start program in the Philippines.
+
+| Technical Area | Hands-on Experience |
+|----------------|---------------------|
+| Linux Administration | Command-line navigation, file management, permissions and package management |
+| Bash Scripting | Shell commands, loops, conditional statements and file automation |
+| Amazon EC2 | Instance deployment, SSH connectivity, web server installation and troubleshooting |
+| Amazon VPC | VPC creation, subnet configuration, route tables and security groups |
+| Cloud Networking | IP addressing, network connectivity and troubleshooting |
+| Cloud Security | Resource permissions, access restrictions and secure connectivity |
+
+I am continuously applying the knowledge gained from these
+laboratories to independently developed cloud portfolio projects.
+
 
 ## Featured Projects
 
