@@ -1,23 +1,22 @@
-
 <h1 align="center">Hi, I'm Ronnel Vasquez 👋</h1>
 
 <h3 align="center">
-Electrical Engineer | Aspiring Cloud Engineer
+Aspiring Cloud Engineer | Registered Electrical Engineer | Former BMS Engineer
 </h3>
 
 <p align="center">
-Building my path into Cloud Infrastructure, Linux and Automation.
+Building practical skills in AWS Cloud Infrastructure, Linux, Networking, and Automation through AWS re/Start and independent projects.
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ronnel-vasquez-ree-rme-b3500a182/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://d258c3asuokc79.cloudfront.net">
-    <img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+    <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white"/>
   </a>
   <a href="https://github.com/iRonnel">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
@@ -25,14 +24,40 @@ Building my path into Cloud Infrastructure, Linux and Automation.
 
 ## About Me
 
-I'm a Registered Electrical Engineer (REE) and Registered Master Electrician (RME) with over 18 months of experience in Building Management Systems and Building Automation.
+I'm a Registered Electrical Engineer (REE) and Registered Master Electrician (RME) with over 18 months of experience in Building Management Systems and Building Automation, including system integration, automation, troubleshooting, testing, and commissioning.
 
-My professional background includes system integration, automation, networking protocols, technical troubleshooting, testing, and commissioning.
+I'm transitioning into Cloud Engineering through AWS re/Start, applying my engineering background to AWS infrastructure, Linux administration, networking, and security through hands-on labs and independent projects. I enjoy solving technical problems and building reliable systems.
 
-Currently, I'm transitioning into Cloud Engineering through the AWS re/Start program, applying my engineering experience to AWS infrastructure, Linux administration, cloud networking, and security through hands-on laboratories and independent projects.
+## Featured Projects
 
-I'm passionate about solving technical problems, building reliable systems, and continuously expanding my cloud computing skills.
+### 01 | Secure Static Portfolio Website on AWS
 
+![Status](https://img.shields.io/badge/Status-Completed-success)
+
+Designed and deployed a secure static portfolio website
+using Amazon S3 and Amazon CloudFront as an independent cloud infrastructure project.
+
+[![Live AWS Portfolio Website](https://raw.githubusercontent.com/iRonnel/aws-static-portfolio-website/main/docs/screenshots/05-live-website.png)](https://d258c3asuokc79.cloudfront.net)
+
+**Key implementations:**
+
+- Private S3 bucket with Block Public Access
+- CloudFront Origin Access Control (OAC)
+- Restricted S3 bucket policy
+- HTTPS redirection, caching, and compression
+- S3 Bucket Versioning
+- CloudFront cache invalidation
+- Security acceptance testing
+- AWS Zero Spend Budget
+- Technical documentation and architecture diagram
+
+**Resources:**
+
+- [GitHub Repository](https://github.com/iRonnel/aws-static-portfolio-website)
+- [Live Website](https://d258c3asuokc79.cloudfront.net)
+- [Architecture Diagram](https://github.com/iRonnel/aws-static-portfolio-website/blob/main/docs/architecture.png)
+- [Deployment Guide](https://github.com/iRonnel/aws-static-portfolio-website/blob/main/docs/deployment-guide.md)
+- [Deployment and Security Test Evidence](https://github.com/iRonnel/aws-static-portfolio-website/tree/main/docs/screenshots)
 
 ## Technical Skills
 
@@ -44,6 +69,8 @@ I'm passionate about solving technical problems, building reliable systems, and 
 ![Amazon EC2](https://img.shields.io/badge/Amazon_EC2-FF9900?style=for-the-badge)
 ![Amazon VPC](https://img.shields.io/badge/Amazon_VPC-8C4FFF?style=for-the-badge)
 ![AWS Budgets](https://img.shields.io/badge/AWS_Budgets-FF9900?style=for-the-badge)
+
+**Independent project:** Amazon S3 (object storage), CloudFront (CDN, caching and invalidation), and AWS Budgets (cost monitoring). **Hands-on AWS re/Start labs:** Amazon EC2 and Amazon VPC.
 
 ### Operating Systems & Scripting
 
@@ -57,7 +84,8 @@ I'm passionate about solving technical problems, building reliable systems, and 
 - VPC, Subnets and Route Tables
 - Internet Gateways and Security Groups
 - SSH and HTTPS
-- S3 Bucket Policies and Origin Access Control
+- Access management with S3 bucket policies and Origin Access Control (OAC)
+- Data protection and recovery planning with S3 Versioning
 
 ### Development & Version Control
 
@@ -77,9 +105,7 @@ I'm passionate about solving technical problems, building reliable systems, and 
 - Technical Troubleshooting
 - Testing and Commissioning
 
-These skills are developed through professional engineering
-experience, AWS re/Start hands-on laboratories, independent
-practice, and personal cloud projects.
+These skills reflect professional engineering experience, AWS re/Start hands-on labs, independent practice, and personal cloud projects. They represent different levels of practical experience, not professional cloud engineering experience.
 
 
 ## AWS re/Start Hands-on Experience
@@ -100,55 +126,19 @@ I am continuously applying the knowledge gained from these
 laboratories to independently developed cloud portfolio projects.
 
 
-## Featured Projects
-
-### 01 | Secure Static Portfolio Website on AWS
-
-![Status](https://img.shields.io/badge/Status-Completed-success)
-
-Designed and deployed a secure static portfolio website
-using Amazon S3 and Amazon CloudFront.
-
-**Key implementations:**
-
-- Private S3 bucket with Block Public Access
-- CloudFront Origin Access Control (OAC)
-- Restricted S3 bucket policy
-- HTTPS redirection, caching, and compression
-- S3 Bucket Versioning
-- CloudFront cache invalidation
-- Security acceptance testing
-- AWS Zero Spend Budget
-- Technical documentation and architecture diagram
-
-**Resources:**
-
-- [GitHub Repository](https://github.com/iRonnel/aws-static-portfolio-website)
-- [Live Website](https://d258c3asuokc79.cloudfront.net)
-- [Architecture Diagram](https://github.com/iRonnel/aws-static-portfolio-website/blob/main/docs/architecture.png)
-- [Deployment Guide](https://github.com/iRonnel/aws-static-portfolio-website/blob/main/docs/deployment-guide.md)
-
-## Currently Learning
-
-- AWS Cloud Infrastructure
-- Linux System Administration
-- Bash Shell Scripting
-- Cloud Networking
-- Cloud Security
-- Git and Version Control
-- Infrastructure Automation
-
 ## Cloud Engineering Portfolio Roadmap
 
-| Project | Status |
-|---------|--------|
-| Secure Static Website on AWS | Completed |
-| Linux Web Server on Amazon EC2 | Planned |
-| Custom AWS VPC Architecture | Planned |
-| CloudWatch Monitoring and Alerts | Planned |
-| Three-Tier AWS Architecture | Planned |
-| Infrastructure as Code | Planned |
-| CI/CD Pipeline Automation | Planned |
+I'm continuing to develop my skills in AWS infrastructure, Linux, Bash, networking, security, version control, and infrastructure automation. The following roadmap tracks independent portfolio projects separately from training labs.
+
+| Project | Technologies | Status |
+|---------|--------------|--------|
+| Secure Static Website on AWS | S3, CloudFront, OAC, AWS Budgets | Completed |
+| Linux Web Server on Amazon EC2 | EC2, Linux, Apache | Planned |
+| Custom AWS VPC Architecture | VPC, Subnets, Route Tables, Security Groups | Planned |
+| CloudWatch Monitoring and Alerts | CloudWatch, SNS | Planned |
+| Three-Tier AWS Architecture | EC2, ALB, VPC, RDS | Planned |
+| Infrastructure as Code | CloudFormation or Terraform | Planned |
+| CI/CD Pipeline Automation | GitHub Actions, AWS | Planned |
 
 ## Professional Development
 
