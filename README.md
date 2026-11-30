@@ -25,21 +25,13 @@ Building my path into Cloud Infrastructure, Linux and Automation.
 
 ## About Me
 
-I'm a Registered Electrical Engineer (REE) and Registered
-Master Electrician (RME) with professional experience in
-Building Management Systems and Building Automation.
+I'm a Registered Electrical Engineer (REE) and Registered Master Electrician (RME) with over 18 months of experience in Building Management Systems and Building Automation.
 
-My background includes system integration, automation,
-technical troubleshooting, testing and commissioning, and
-communication protocols such as BACnet and Modbus.
+My professional background includes system integration, automation, networking protocols, technical troubleshooting, testing, and commissioning.
 
-I'm currently transitioning into Cloud Engineering through
-the AWS re/Start program, developing practical skills in
-AWS Cloud Infrastructure, Linux Administration, Networking,
-Cloud Security, and Infrastructure Automation.
+Currently, I'm transitioning into Cloud Engineering through the AWS re/Start program, applying my engineering experience to AWS infrastructure, Linux administration, cloud networking, and security through hands-on laboratories and independent projects.
 
-I enjoy understanding how systems work, solving technical
-problems, and continuously learning new technologies.
+I'm passionate about solving technical problems, building reliable systems, and continuously expanding my cloud computing skills.
 
 
 ## Technical Skills
