@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Ronnel Vasquez 👋</h1>
 
 <h3 align="center">
-Aspiring Cloud Engineer | Registered Electrical Engineer | Former BMS Engineer
+Aspiring Cloud Engineer | AWS re/Start Trainee | Engineering Professional
 </h3>
 
 <p align="center">
