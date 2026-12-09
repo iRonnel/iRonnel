@@ -59,6 +59,34 @@ using Amazon S3 and Amazon CloudFront as an independent cloud infrastructure pro
 - [Deployment Guide](https://github.com/iRonnel/aws-static-portfolio-website/blob/main/docs/deployment-guide.md)
 - [Deployment and Security Test Evidence](https://github.com/iRonnel/aws-static-portfolio-website/tree/main/docs/screenshots)
 
+### 02 | Linux Web Server on Amazon EC2
+
+![Status](https://img.shields.io/badge/Status-Completed-success)
+
+Deployed and tested a Linux-based Apache web server on Amazon EC2 using my personal AWS Free Tier account. Automated website deployment with Bash, verified security controls, diagnosed connectivity issues, and decommissioned the infrastructure after testing.
+
+[![Project 02 AWS architecture](https://raw.githubusercontent.com/iRonnel/aws-ec2-linux-web-server/main/docs/architecture.png)](https://github.com/iRonnel/aws-ec2-linux-web-server)
+
+**Key implementations:**
+
+- Amazon EC2 (t3.micro), Amazon Linux 2023 and encrypted gp3 EBS storage
+- Public HTTP access and SSH restricted to my administrator IP
+- Apache deployment and service management with systemd
+- Bash deployment automation and SHA-256 file integrity verification
+- IMDSv2 enforcement and Linux file permission verification
+- Controlled Apache outage recovery and real SSH connectivity troubleshooting
+- Local backup and verified cleanup of project resources
+
+**Resources:**
+
+- [GitHub Repository](https://github.com/iRonnel/aws-ec2-linux-web-server)
+- [Archived Website Demonstration](https://d258c3asuokc79.cloudfront.net/projects/project-02/index.html)
+- [Architecture Diagram](https://github.com/iRonnel/aws-ec2-linux-web-server/blob/main/docs/architecture.png)
+- [Deployment Guide](https://github.com/iRonnel/aws-ec2-linux-web-server/blob/main/docs/deployment-guide.md)
+- [Testing and Troubleshooting Evidence](https://github.com/iRonnel/aws-ec2-linux-web-server/tree/main/docs/screenshots)
+
+*The original EC2 instance has been decommissioned. The archived demonstration is served through the existing S3 and CloudFront portfolio.*
+
 ## Technical Skills
 
 ### AWS Cloud Services
@@ -67,15 +95,18 @@ using Amazon S3 and Amazon CloudFront as an independent cloud infrastructure pro
 ![Amazon S3](https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge)
 ![CloudFront](https://img.shields.io/badge/CloudFront-8C4FFF?style=for-the-badge)
 ![Amazon EC2](https://img.shields.io/badge/Amazon_EC2-FF9900?style=for-the-badge)
+![Amazon EBS](https://img.shields.io/badge/Amazon_EBS-569A31?style=for-the-badge)
 ![Amazon VPC](https://img.shields.io/badge/Amazon_VPC-8C4FFF?style=for-the-badge)
 ![AWS Budgets](https://img.shields.io/badge/AWS_Budgets-FF9900?style=for-the-badge)
 
-**Independent project:** Amazon S3 (object storage), CloudFront (CDN, caching and invalidation), and AWS Budgets (cost monitoring). **Hands-on AWS re/Start labs:** Amazon EC2 and Amazon VPC.
+**Independent projects:** Amazon S3 (object storage), CloudFront (CDN, caching and invalidation), Amazon EC2 (Linux web server), Amazon EBS (encrypted storage), default VPC networking, and AWS Budgets (cost monitoring). **Hands-on AWS re/Start labs:** Amazon EC2 and Amazon VPC.
 
 ### Operating Systems & Scripting
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+
+Practical experience with Linux file permissions, package management, Apache, systemd, SSH/SCP and Bash deployment automation through independent projects and training labs.
 
 ### Networking & Security
 
@@ -86,6 +117,7 @@ using Amazon S3 and Amazon CloudFront as an independent cloud infrastructure pro
 - SSH and HTTPS
 - Access management with S3 bucket policies and Origin Access Control (OAC)
 - Data protection and recovery planning with S3 Versioning
+- IMDSv2 enforcement and EBS encryption
 
 ### Development & Version Control
 
@@ -133,7 +165,7 @@ I'm continuing to develop my skills in AWS infrastructure, Linux, Bash, networki
 | Project | Technologies | Status |
 |---------|--------------|--------|
 | Secure Static Website on AWS | S3, CloudFront, OAC, AWS Budgets | Completed |
-| Linux Web Server on Amazon EC2 | EC2, Linux, Apache | Planned |
+| [Linux Web Server on Amazon EC2](https://github.com/iRonnel/aws-ec2-linux-web-server) | EC2, EBS, Linux, Apache, Bash | Completed |
 | Custom AWS VPC Architecture | VPC, Subnets, Route Tables, Security Groups | Planned |
 | CloudWatch Monitoring and Alerts | CloudWatch, SNS | Planned |
 | Three-Tier AWS Architecture | EC2, ALB, VPC, RDS | Planned |
